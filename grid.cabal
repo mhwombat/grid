@@ -1,6 +1,6 @@
 cabal-version:      2.4
 name:               grid
-version:            8.0.2
+version:            8.0.3
 synopsis:           Tools for working with regular grids (graphs, lattices).
 description:
   Please see the README on GitHub at <https://github.com/mhwombat/grid#readme>
@@ -12,7 +12,7 @@ author:             Amy de Buitléir
 maintainer:         amy@nualeargais.ie
 copyright:          2010-2022 Amy de Buitléir
 category:           Math
-extra-source-files:
+extra-doc-files:
   CHANGELOG.md
   README.md
 
@@ -47,7 +47,7 @@ library
   ghc-options:      -Wall -Wunused-packages
   build-depends:
     , base        >=4.8 && <5
-    , containers  >= 0.6.4 && < 0.8
+    , containers  >= 0.6.4 && < 0.9
   other-extensions:
     CPP
     ConstrainedClassMethods

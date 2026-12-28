@@ -1,5 +1,6 @@
 # Changelog for grid
 
+8.0.3 Expanded dependency bounds
 8.0.2 Reformatted source code.
 
 8.0.1 Switch to Nix flake builds.

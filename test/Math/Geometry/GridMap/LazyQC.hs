@@ -23,7 +23,7 @@ module Math.Geometry.GridMap.LazyQC
   ) where
 
 import Control.Monad                        (replicateM)
-import Data.List                            (foldl', intersect, (\\))
+import Data.List                            (intersect, (\\))
 import Data.Maybe                           (isJust, isNothing)
 import Math.Geometry.Grid                   qualified as G
 import Math.Geometry.Grid.Square            (RectSquareGrid (..))
