@@ -53,7 +53,7 @@ sizedGridMap n = do
       -- Arbitrarily delete some values from the map
       m <- choose (0,n)
       ks <- replicateM m . elements . G.indices $ g
-      return $ foldl' (flip GM.delete) gm ks
+      return $ foldr GM.delete gm ks
 
 instance Arbitrary (LGridMap RectSquareGrid Int) where
   arbitrary = sized sizedGridMap
